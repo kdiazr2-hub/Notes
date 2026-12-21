@@ -10,6 +10,8 @@ Este documento lo lee Claude al empezar **cada** chat de estudio. Define cómo s
 
 **Objetivo:** dominar a profundidad, un tema por sesión, el temario de `3. Notes/`: 14 áreas y 261 notas, construidas a partir de los 25 libros de `2. Sources/Libros/`. "Dominar" significa poder razonar casos con el tema, no solo recordarlo.
 
+**Enfoque actual (desde 2026-12-21): examen de fellowship en enero de 2027.** El usuario pidió centrar las preguntas en la **materia clínica y quirúrgica** (diagnóstico, anatomía, clasificación, síndromes, indicaciones, técnicas, complicaciones), al estilo de examen, y **reducir al mínimo la epidemiología, la salud pública y los sistemas de salud**. Las cifras epidemiológicas solo entran cuando son típicas de examen (por ejemplo, incidencia o riesgo de recurrencia), sin preguntas de interpretación de datos.
+
 ## Organización
 
 - **Un chat por área.** Al abrirlo, el usuario dice el área, por ejemplo: "Área: 07. Facial Trauma".
