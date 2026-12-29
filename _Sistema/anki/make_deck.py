@@ -13,7 +13,8 @@ Formato del JSON:
   "imagenes": {"clave": "2. Sources/Figuras/<Área>/<archivo>.jpg"},   # rutas desde la raíz del vault
   "tarjetas": [
     {"p": "Question", "r": "Answer", "img_p": "clave opcional", "img_r": "clave opcional",
-     "guid": "opcional"}
+     "guid": "opcional",
+     "fuente": "opcional: fuente propia de la tarjeta (p. ej., autor y año de un estudio)"}
   ]
 }
 
@@ -68,7 +69,7 @@ def main():
     for t in datos['tarjetas']:
         p = t['p'] + img(t.get('img_p'))
         r = t['r'] + img(t.get('img_r'))
-        mazo.add_note(genanki.Note(model=MODELO, fields=[p, r, datos['fuente']],
+        mazo.add_note(genanki.Note(model=MODELO, fields=[p, r, t.get('fuente', datos['fuente'])],
                                    tags=datos.get('etiquetas', []),
                                    guid=t.get('guid') or genanki.guid_for(p)))
 
