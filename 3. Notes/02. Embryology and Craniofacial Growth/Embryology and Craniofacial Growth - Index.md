@@ -19,7 +19,7 @@ sesiones: 12
 ## 2. Craniofacial development
 - [ ] [[01. Calvaria and cranial base]]
 - [ ] [[02. Facial skeleton and paranasal sinuses]]
-- [ ] [[03. Development of the palate]]
+- [x] [[03. Development of the palate]]
 - [ ] [[04. Mandible and temporomandibular joint]]
 - [ ] [[05. Skull growth, sutures and cephalometrics]]
 - [ ] [[06. Tongue, tonsils, salivary glands and muscles]]

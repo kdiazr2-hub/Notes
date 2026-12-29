@@ -1,0 +1,194 @@
+{
+ "mazo": "Oral and Maxillofacial Surgery::02 Embryology and Craniofacial Growth::03 Development of the palate",
+ "fuente": "Embryology 03 · Development of the palate",
+ "etiquetas": [
+  "embryology",
+  "palate",
+  "cleft",
+  "session03"
+ ],
+ "prefijo_media": "notes_embr03_",
+ "imagenes": {
+  "etapas": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-1 - Palatal shelves vertical, elevated and fused (54, 57, 63 days).jpg",
+  "sem": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-2 - Palatogenesis with tongue and medial-edge epithelium (SEM).jpg",
+  "primordios": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-3 - The three primordia of the palate.jpg",
+  "lineas": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-5 - Lines of fusion of the palatal primordia.jpg",
+  "variantes": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-9 - Variations in palatal clefting.jpg",
+  "bilateral": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-10 - Bilateral cleft palate in coronal section.jpg",
+  "unilateral": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-11 - Unilateral cleft palate in coronal section.jpg",
+  "musculos": "2. Sources/Figuras/02. Embryology and Craniofacial Growth/Sperber Fig 10-12 - Palatal muscles, normal versus cleft.jpg"
+ },
+ "tarjetas": [
+  {
+   "p": "Name the three primordia of the palate and the prominence each comes from",
+   "r": "Right and left <b>lateral palatal shelves</b> (from the <b>maxillary</b> prominences) and the <b>primary palate</b> (from the <b>frontonasal</b> prominence, by midline merging of the medial nasal prominences).",
+   "img_r": "primordios"
+  },
+  {
+   "p": "Primary palate vs premaxilla",
+   "r": "The <b>primary palate</b> is the embryological primordium (midline merging of the medial nasal prominences). The <b>premaxilla</b> (intermaxillary segment) is the bone it produces, carrying the <b>four upper incisors</b>."
+  },
+  {
+   "p": "Merging vs fusion: which prominences, what product, what failure?",
+   "r": "<b>Merging</b> (midline): the two <b>medial nasal</b> prominences → philtrum, median tubercle, nasal tip, primary palate; failure gives rare <b>median</b> defects. <b>Fusion</b> (lateral): <b>medial nasal + maxillary</b> each side → lip and alveolar continuity; failure gives the <b>typical lateral cleft lip</b>."
+  },
+  {
+   "p": "Where exactly is the nasal fin, and what does its failure cause?",
+   "r": "Between the <b>medial nasal and the maxillary</b> prominence of the same side. It should disintegrate at <b>d47–48</b>; failure prevents the intermingling of their mesenchyme → <b>cleft lip</b> (Sperber, p. 35)."
+  },
+  {
+   "p": "Why is a typical cleft lip never in the midline?",
+   "r": "Because the midline is built by <b>merging</b> of the two medial nasal prominences. The cleft is a failure of the <b>lateral fusion</b> of medial nasal with maxillary, so it falls <b>lateral to the philtrum</b>."
+  },
+  {
+   "p": "What orientation do the palatal shelves start in, and what is in the way?",
+   "r": "They hang <b>vertically</b> on either side of the <b>tongue</b>. They must swing horizontal before they can meet and fuse.",
+   "img_r": "primordios"
+  },
+  {
+   "p": "How long does the vertical-to-horizontal transition of the shelves take?",
+   "r": "It is <b>completed within hours</b> (Sperber, p. 115). A very narrow window, which is why delay is so damaging."
+  },
+  {
+   "p": "What generates the intrinsic shelf-elevating force?",
+   "r": "Chiefly the <b>accumulation and hydration of hyaluronic acid</b>, giving a sudden rise in tissue turgor. Aligned, <b>contractile</b> palatal mesenchymal cells direct the force."
+  },
+  {
+   "p": "Besides tongue withdrawal, name the mechanisms that let the shelves meet",
+   "r": "<b>Mouth-opening reflexes</b> pull the tongue out; <b>head uprighting</b> withdraws the face from the heart prominence so the jaw can open; the mandible becomes <b>prognathic</b> and <b>Meckel's cartilage</b> grows forward, relocating the tongue anteriorly; stomodeal height increases while <b>maxillary width stays stable</b>."
+  },
+  {
+   "p": "Key dates of palatogenesis",
+   "r": "Shelves still <b>vertical d54</b> · <b>elevated d56–57</b> · <b>fused d60–63</b>. (For the lip: upper lip d37–41, primary palate d44, nasal fin d47–48.)",
+   "img_r": "etapas"
+  },
+  {
+   "p": "In which direction does the palate fuse normally, and in which direction do clefts advance?",
+   "r": "Fusion runs <b>anterior → posterior</b> (hard palate first, then soft). Clefts advance <b>posterior → anterior</b>, the opposite direction — so severe clefts always involve the posterior palate."
+  },
+  {
+   "p": "What is the mildest form of cleft palate, and why that one?",
+   "r": "<b>Bifid uvula</b>. Because normal fusion finishes last at the posterior end, so the posterior palate is the first thing to fail."
+  },
+  {
+   "p": "What must happen to the medial-edge epithelium (MEE) for fusion, and what if it does not?",
+   "r": "Decline of <b>epidermal growth factor receptors</b> → <b>apoptosis</b> (restricted to the periderm), plus <b>epithelial–mesenchymal transformation</b> of MEE basal cells. If it persists: <b>epithelial pearls</b> and failure of fusion.",
+   "img_r": "sem"
+  },
+  {
+   "p": "Which adult landmark marks the junction of all three palatal primordia?",
+   "r": "The <b>incisive papilla</b>, overlying the <b>incisive canal</b>. The shelf-to-shelf line is marked by the <b>median palatine raphe</b> (surface) and the <b>midpalatal suture</b> (bone).",
+   "img_r": "lineas"
+  },
+  {
+   "p": "Spina's classification: the three types and what each means embryologically",
+   "r": "<b>Pre-foraminal</b>: lip ± alveolus, anterior to the incisive foramen → <b>primary palate</b> failed (d37–48). <b>Trans-foraminal</b>: crosses the foramen → <b>both</b>. <b>Post-foraminal</b>: palate only → <b>secondary palate</b> failed (d56–60). Each complete or incomplete.",
+   "img_r": "lineas"
+  },
+  {
+   "p": "Are cleft lip and cleft palate determined together or independently?",
+   "r": "<b>Independently</b> (Sperber, p. 120). They are different processes at different times (d37–48 vs d56–60), so a complete cleft lip with an intact palate is entirely expected."
+  },
+  {
+   "p": "Where does an alveolar cleft usually run?",
+   "r": "Between the <b>lateral incisor and the canine</b> — the embryological seam between primary and secondary palate."
+  },
+  {
+   "p": "Unilateral vs bilateral cleft palate on a coronal section: how do you tell?",
+   "r": "<b>Unilateral</b>: the nasal septum fuses with <b>one</b> shelf, and the mouth opens into <b>one</b> nasal cavity. <b>Bilateral</b>: the septum fuses with <b>neither</b>, and the mouth opens into <b>both</b>.",
+   "img_r": "unilateral"
+  },
+  {
+   "p": "Which palatal muscle is the odd one out, and in what two ways?",
+   "r": "<b>Tensor veli palatini</b>: it is <b>first arch</b> and innervated by the <b>trigeminal (V)</b>, while levator veli palatini, uvular, palatoglossus and palatopharyngeus are <b>fourth arch</b> (pharyngeal plexus / vagus). It is also the <b>earliest</b> to form, myoblasts at 40 days."
+  },
+  {
+   "p": "Order in which the palatal muscles appear",
+   "r": "<b>Tensor veli palatini 40 d</b> → palatopharyngeus 45 d → levator veli palatini 8th week → palatoglossus and uvular muscle 9th week; palatoglossus attaches to the soft palate in the 11th week."
+  },
+  {
+   "p": "What is wrong with the levator veli palatini in a cleft palate, and what operation addresses it?",
+   "r": "It <b>does not reach the midline</b>: instead of forming a transverse sling it inserts on the <b>posterior edge of the hard palate</b>. <b>Intravelar veloplasty</b> reconstructs the sling.",
+   "img_r": "musculos"
+  },
+  {
+   "p": "The three signs of a submucous cleft palate",
+   "r": "<b>Bifid uvula</b>, <b>notch in the posterior hard palate</b> (loss of the posterior nasal spine) and a <b>zona pellucida</b>, the bluish midline streak from muscular diastasis. The defect is muscular: the levator fibres fail to fuse while the mucosa stays intact."
+  },
+  {
+   "p": "What is the clinical trap of a submucous cleft palate?",
+   "r": "The child is asymptomatic until an <b>adenoidectomy</b> removes the pad that was compensating, unmasking <b>velopharyngeal insufficiency</b>. Examine the palate before operating on adenoids."
+  },
+  {
+   "p": "Robin sequence: the causal chain",
+   "r": "<b>Micrognathia → glossoptosis</b> (tongue high and posterior) <b>→ shelves cannot elevate → U-shaped cleft palate</b>, plus <b>airway obstruction</b>. A sequence: one primary defect triggers the rest."
+  },
+  {
+   "p": "Why is the lip never involved in Robin sequence?",
+   "r": "The lip closes at <b>d41</b>; the tongue only obstructs shelf elevation at <b>d56</b>. Different windows."
+  },
+  {
+   "p": "Why is isolated cleft palate commoner in females?",
+   "r": "Because shelf <b>elevation and fusion begin a few days earlier in male embryos</b>, so the female window stays open (and vulnerable) longer (Sperber, p. 115, footnote)."
+  },
+  {
+   "p": "Four mechanisms by which a cleft palate can arise",
+   "r": "<b>Delayed elevation</b> (the head keeps growing, the gap widens and the shelves can no longer meet), <b>defective fusion</b>, <b>failure of medial-edge epithelial cell death</b>, and <b>failure of mesenchymal consolidation</b> (plus possible post-fusion rupture)."
+  },
+  {
+   "p": "Why does rapid palatal expansion still work in an adult?",
+   "r": "The midpalatal suture retains a <b>syndesmosis</b>: obliteration may begin in adolescence but complete fusion is rare before <b>30 years</b>. Forced separation re-institutes compensatory bone growth at the suture."
+  },
+  {
+   "p": "Epstein's pearls vs Bohn's nodules vs dental lamina cysts",
+   "r": "<b>Epstein's pearls</b>: median raphe and hard/soft palate junction. <b>Bohn's nodules</b>: buccal and lingual aspects of the alveolar ridges. <b>Dental lamina cysts</b>: crests of the alveolar ridges. All usually disappear by the <b>3rd postnatal month</b>."
+  },
+  {
+   "p": "An anterior midline maxillary cyst in the primary-palate region: fissural or not?",
+   "r": "<b>Not fissural.</b> It is a <b>nasopalatine duct cyst</b> encroaching anteriorly. True fissural median palatal “rest” cysts arise from epithelial pearls entrapped in the raphe of the hard palate."
+  },
+  {
+   "p": "What is Cupid's bow, and what is it derived from?",
+   "r": "The “M” of the vermilion–cutaneous border: two lateral <b>peaks</b>, a central dip, the <b>median tubercle</b> below and the <b>philtral columns</b> above. Entirely derived from the <b>merged medial nasal prominences</b> (frontonasal)."
+  },
+  {
+   "p": "In a unilateral cleft lip, why is the Cupid's bow peak on the cleft side elevated rather than missing?",
+   "r": "Because the <b>orbicularis oris inserts abnormally</b> — into the <b>columellar base</b> medially and the <b>alar base</b> laterally — pulling vertically. It is a <b>vector</b> problem, not tissue deficiency, which is why the repair releases the muscle and <b>rotates the medial segment down</b>."
+  },
+  {
+   "p": "Define Noordhoff's point",
+   "r": "On the <b>lateral</b> lip element: the <b>most medial point where the dry vermilion is at its greatest volume</b>, marked at the end of the white-roll pigmentation. It becomes the new <b>Cupid's bow peak</b> (Alonso, ch. 7, citing Noordhoff)."
+  },
+  {
+   "p": "The two ways of marking Noordhoff's point wrong, and their results",
+   "r": "<b>Too medial</b> → <b>whistle deformity</b>: not enough vermilion to rebuild the median tubercle. <b>Too lateral</b> → a <b>transversely short lip</b>."
+  },
+  {
+   "p": "The four steps of rotation–advancement, in terms of what each fixes",
+   "r": "1. <b>Release</b> the orbicularis from its columellar and alar insertions. 2. <b>Rotate</b> the medial segment <b>down</b> to level the Cupid's bow peak. 3. <b>Advance</b> the lateral segment, cut at <b>Noordhoff's point</b>, to fill the defect. 4. <b>Rebuild the muscle ring</b> across the midline."
+  },
+  {
+   "p": "What is Simonart's band, and is the cleft complete or incomplete?",
+   "r": "A soft-tissue band bridging the cleft margins, usually at the <b>nostril base</b>, while the alveolar <b>skeleton is completely cleft</b>. The cleft is still classified <b>complete</b>, noted “sb”."
+  },
+  {
+   "p": "Why is Simonart's band favourable to the surgeon?",
+   "r": "It acts as a <b>natural lip adhesion</b>: maintains nasal form, <b>reduces the soft-tissue cleft width</b> and <b>limits segmental displacement</b>, making primary repair easier. It is <b>not</b> harvested as graft tissue (Secrets, ch. 38, p. 385)."
+  },
+  {
+   "p": "Identify each stage and give its day",
+   "r": "<b>Top, 54 days</b>: shelves <b>vertical</b> beside the tongue. <b>Middle, 57 days</b>: <b>elevated</b>, horizontal. <b>Bottom, 63 days</b>: <b>fused</b>, joined to the nasal septum.",
+   "img_p": "etapas"
+  },
+  {
+   "p": "Which cleft is this on coronal section, and how do you know?",
+   "r": "<b>Bilateral</b>: the nasal septum fuses with <b>neither</b> palatal shelf, so the mouth opens into <b>both</b> nasal cavities.",
+   "img_p": "bilateral"
+  },
+  {
+   "p": "Rank these three by severity and name each",
+   "r": "(a) <b>Bifid uvula</b>, the mildest · (b) <b>unilateral</b> cleft lip and palate · (c) <b>bilateral</b> cleft lip and palate. Severity always advances from posterior to anterior.",
+   "img_p": "variantes"
+  }
+ ]
+}
