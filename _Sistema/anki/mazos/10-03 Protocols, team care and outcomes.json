@@ -1,0 +1,185 @@
+{
+ "mazo": "Oral and Maxillofacial Surgery::10 Cleft Lip and Palate::03 Protocols, team care and outcomes",
+ "fuente": "Cleft 03 · Protocols and timing (Alonso Ch. 6; OMFS Secrets Ch. 38; Thaller Ch. 11)",
+ "etiquetas": [
+  "cleft",
+  "protocols",
+  "timing",
+  "session03"
+ ],
+ "prefijo_media": "notes_cleft03_",
+ "imagenes": {
+  "antes": "2. Sources/Figuras/10. Cleft Lip and Palate/Thaller Fig 11-1 - Unrepaired alveolar cleft, fistulas and maxillary hypoplasia at 15 years.jpg",
+  "despues": "2. Sources/Figuras/10. Cleft Lip and Palate/Thaller Fig 11-4 - Same patient after graft, Le Fort I and rhinoplasty in sequence.jpg",
+  "hueso": "2. Sources/Figuras/10. Cleft Lip and Palate/Ferraro Fig 30.23 - Skeletal features of the cleft maxilla.jpg",
+  "nariz": "2. Sources/Figuras/10. Cleft Lip and Palate/Thaller Fig 11-6 - Unilateral cleft nasal deformity and repair.jpg",
+  "musculos": "2. Sources/Figuras/10. Cleft Lip and Palate/OMFS Secrets Fig 38-2 - Soft palate musculature, normal vs cleft.jpg"
+ },
+ "tarjetas": [
+  {
+   "p": "In the cleft protocol, what sets the age of each operation?",
+   "r": "A <b>developmental event</b>: lip = anesthetic safety; palate = speech; alveolar graft = canine eruption; orthognathic surgery = end of growth; nose = stable maxilla."
+  },
+  {
+   "p": "Rule of tens for cleft lip repair",
+   "r": "≥<b>10 weeks</b>, ≥<b>10 lb</b> (~4.5 kg), hemoglobin ≥<b>10 g/dL</b>."
+  },
+  {
+   "p": "Usual age of palatoplasty, and what counts as early?",
+   "r": "Usual <b>9–12 months</b> (range up to 18). Early = about <b>6 months</b>. It must come <b>before</b> speech is acquired."
+  },
+  {
+   "p": "Alveolar bone graft: before or after canine eruption?",
+   "r": "<b>BEFORE</b> eruption, with the canine root <b>½–⅔</b> formed (usually 9–11 years)."
+  },
+  {
+   "p": "Why must the alveolar graft precede canine eruption?",
+   "r": "Two-way exchange: the graft gives the canine <b>bone</b>; the erupting canine gives the graft <b>function</b>, so it does not resorb."
+  },
+  {
+   "p": "What happens if you graft the alveolar cleft after the canine has erupted?",
+   "r": "<b>Root resorption</b> and <b>graft failure</b> are common."
+  },
+  {
+   "p": "A colleague wants to wait for the canine to erupt 'so we don't injure it' before grafting. What do you answer?",
+   "r": "Waiting causes the harm: the canine may impact or erupt into a cleft without bone, and the graft loses its functional stimulus. Graft now."
+  },
+  {
+   "p": "Maxillary expansion: before or after the alveolar graft? Why?",
+   "r": "Usually <b>before</b>: shows the true defect size, gives access to the fistula and corrects the crossbite before the segments are joined. Some authors expand afterwards."
+  },
+  {
+   "p": "What precaution applies to teeth next to an ungrafted alveolar cleft?",
+   "r": "Avoid orthodontic movement or rotation: their <b>bony support is poor</b>."
+  },
+  {
+   "p": "What should be closed in the same operation as the alveolar graft?",
+   "r": "The <b>nasoalveolar (oronasal) fistula</b>."
+  },
+  {
+   "p": "Age for cleft orthognathic surgery in girls vs boys",
+   "r": "Girls <b>14–16</b>, boys <b>16–18</b>, after growth has ended (confirm with serial cephalograms)."
+  },
+  {
+   "p": "Cleft patient needing Le Fort I and definitive rhinoplasty: which first, and why?",
+   "r": "<b>Maxilla first</b>: it is the base that supports the nose."
+  },
+  {
+   "p": "How long does Burstein wait between maxillary advancement and definitive cleft rhinoplasty?",
+   "r": "At least <b>9 months</b>. He advises against doing both at the same time.",
+   "fuente": "Thaller, Craniofacial Surgery, Ch. 11, pp. 165–166"
+  },
+  {
+   "p": "In what order would you treat this 15-year-old?",
+   "r": "<b>Alveolar graft + fistula closure</b> (15) → <b>maxillary advancement</b> (16) → <b>rhinoplasty</b> (17).",
+   "img_p": "antes",
+   "img_r": "despues"
+  },
+  {
+   "p": "What does this figure show about the bone around an alveolar cleft?",
+   "r": "Hypoplastic bone at the cleft edges, a concave lateral wall on the cleft side and the nasal spine deviated away from the cleft.",
+   "img_p": "hueso"
+  },
+  {
+   "p": "Name the main features of the unilateral cleft nose shown here",
+   "r": "Septum and columella deviated, retrodisplaced ala and a <b>buckled lower lateral cartilage</b> on the cleft side.",
+   "img_p": "nariz"
+  },
+  {
+   "p": "Speech vs growth: what does each part of the palate prefer?",
+   "r": "<b>Soft</b> palate: early repair (speech). <b>Hard</b> palate: late repair in theory (growth center)."
+  },
+  {
+   "p": "Consequence of repairing the soft palate too late",
+   "r": "<b>Compensatory articulation</b>: glottal stops and pharyngeal fricatives."
+  },
+  {
+   "p": "Consequence attributed to early hard palate repair",
+   "r": "<b>Midface hypoplasia</b>: concave profile, class III, crossbite, possible Le Fort I. Intrinsic deficiency, technique and surgeon also contribute."
+  },
+  {
+   "p": "Why does compensatory articulation persist after a good palate repair?",
+   "r": "It is a <b>learned habit</b>, so it needs <b>speech therapy</b>, not surgery."
+  },
+  {
+   "p": "Hypernasality vs glottal stops after palatoplasty: how do you treat each?",
+   "r": "Hypernasality/nasal emission = <b>VPI</b>, structural, may need <b>surgery</b>. Glottal stops = learned habit → <b>therapy</b>."
+  },
+  {
+   "p": "Velopharyngeal insufficiency vs incompetence",
+   "r": "<b>Insufficiency</b>: structure (short or missing tissue). <b>Incompetence</b>: movement (neuromuscular)."
+  },
+  {
+   "p": "When do you evaluate for VPI after palatoplasty, and when is surgery usually done?",
+   "r": "Evaluate at <b>4–5 years</b>; surgery, if needed, at <b>5–7 years</b>. Both come <b>before</b> the alveolar graft."
+  },
+  {
+   "p": "Which study shows the velopharyngeal gap before VPI surgery?",
+   "r": "<b>Nasoendoscopy during speech</b>: gap size and lateral wall movement."
+  },
+  {
+   "p": "Which short ENT procedure is often combined with palatoplasty?",
+   "r": "Myringotomy with <b>ventilation tubes</b>."
+  },
+  {
+   "p": "Mechanism of otitis media with effusion in cleft palate",
+   "r": "Abnormal <b>tensor veli palatini</b> → Eustachian tube does not open → negative pressure → fluid <b>forms in</b> the middle ear → conductive hearing loss.",
+   "img_r": "musculos"
+  },
+  {
+   "p": "Tensor vs levator veli palatini: nerve, function and what fails",
+   "r": "<b>Tensor</b>: V3, opens the Eustachian tube → <b>ear</b>. <b>Levator</b>: pharyngeal plexus (X), lifts the velum → <b>speech</b>.",
+   "img_r": "musculos"
+  },
+  {
+   "p": "Four non-surgical areas to check before closing any cleft treatment plan",
+   "r": "<b>Ear, speech, teeth, mind</b> (audiology/ENT, speech therapy, orthodontics, psychology)."
+  },
+  {
+   "p": "A bullied 10-year-old's parents want definitive cleft rhinoplasty now. What do you offer?",
+   "r": "Psychological support <b>now</b>, consider a <b>limited</b> nasal correction, and explain that the definitive nose comes after the maxilla."
+  },
+  {
+   "p": "What must you evaluate before a Le Fort I in a cleft patient, and why?",
+   "r": "<b>Speech with nasal endoscopy</b>: advancement can cause or worsen <b>VPI</b>."
+  },
+  {
+   "p": "Why can good dental casts mislead you in a cleft patient?",
+   "r": "Orthodontic <b>compensation</b> can give a class I occlusion while the midface stays concave (skeletal class III)."
+  },
+  {
+   "p": "GOSLON yardstick vs Asher-McDade: what does each measure?",
+   "r": "GOSLON: <b>dental arch relationship</b>. Asher-McDade: <b>nasolabial appearance</b>."
+  },
+  {
+   "p": "Robin sequence: airway ladder",
+   "r": "<b>Position</b> (prone/lateral) → <b>nasopharyngeal airway</b> → <b>nasoendoscopy + polysomnography</b> → surgery (tongue-lip adhesion, distraction, tracheostomy).",
+   "fuente": "Alonso, Ch. 15, pp. 231–241"
+  },
+  {
+   "p": "Robin sequence: what does polysomnography tell you that nasoendoscopy does not, and vice versa?",
+   "r": "Polysomnography: <b>how severe</b>, obstructive vs central. Nasoendoscopy: <b>at what level</b> (e.g., laryngomalacia, which distraction does not fix).",
+   "fuente": "Alonso, Ch. 15, pp. 231–232"
+  },
+  {
+   "p": "Scandcleft RCT: hard palate closed at 12 vs 36 months in UCLP. Results at 5 years?",
+   "r": "Consonants correct <b>82 % vs 78 %</b> (p = 0.045), favoring 12 months. <b>No difference in occlusion</b>.",
+   "fuente": "Willadsen 2017, PMID 28218556; Karsten 2017, PMID 28218557"
+  },
+  {
+   "p": "TOPS RCT: palatoplasty at 6 vs 12 months. VPI at 5 years, and in whom does it apply?",
+   "r": "<b>8.9 % vs 15.0 %</b> (RR 0.59). Only <b>isolated, nonsyndromic cleft palate</b>, not UCLP.",
+   "fuente": "Gamble 2023, N Engl J Med, PMID 37646677"
+  },
+  {
+   "p": "Cleft lip repair before 3 months: what is the trade-off?",
+   "r": "Less hypertrophic scarring (<b>3.2 % vs 5.2 %</b>) but more revisions (<b>6.6 % vs 2.6 %</b>). Retrospective database.",
+   "fuente": "Hayden 2026, PMID 41582726"
+  },
+  {
+   "p": "How strong is the evidence for alveolar grafting before 12 years?",
+   "r": "It favors grafting before 12, but the quality is <b>very low</b>.",
+   "fuente": "Siva 2026, PMID 41700995"
+  }
+ ]
+}

@@ -13,7 +13,7 @@ sesiones: 14
 ## 1. Foundations
 - [x] [[01. Global cleft care and health systems]]
 - [x] [[02. Genetics and classification of clefts]]
-- [ ] [[03. Protocols, team care and outcomes]]
+- [x] [[03. Protocols, team care and outcomes]]
 - ↗ [[03. Development of the palate]] · *Embryology and Craniofacial Growth*
 
 ## 2. Cleft lip and nose
