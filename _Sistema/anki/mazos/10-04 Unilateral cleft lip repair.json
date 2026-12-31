@@ -1,0 +1,179 @@
+{
+ "mazo": "Oral and Maxillofacial Surgery::10 Cleft Lip and Palate::04 Unilateral cleft lip repair",
+ "fuente": "Cleft 04 · Unilateral cleft lip repair (Alonso Ch. 7; OMFS Secrets Ch. 38; Thaller Ch. 10)",
+ "etiquetas": [
+  "cleft",
+  "cleft-lip",
+  "cheiloplasty",
+  "session04"
+ ],
+ "prefijo_media": "notes_cleft04_",
+ "imagenes": {
+  "esquema": "2. Sources/Figuras/10. Cleft Lip and Palate/Scheme - Where Millard, Tennison-Randall and Fisher gain lip height.jpg",
+  "cicatrices": "2. Sources/Figuras/10. Cleft Lip and Palate/Scheme - Final scars of three cleft lip repairs (unlabeled).jpg",
+  "millard": "2. Sources/Figuras/10. Cleft Lip and Palate/OMFS Secrets Fig 38-4 - Millard rotation-advancement repair.jpg",
+  "nariz": "2. Sources/Figuras/10. Cleft Lip and Palate/Thaller Fig 11-6 - Unilateral cleft nasal deformity and repair.jpg"
+ },
+ "tarjetas": [
+  {
+   "p": "What is the basic geometric problem in a unilateral cleft lip?",
+   "r": "The <b>medial segment is vertically short</b>. Every technique must supply the missing height."
+  },
+  {
+   "p": "What do you measure first when planning a unilateral cleft lip repair?",
+   "r": "Lip height on the healthy side minus the cleft side = <b>missing millimeters</b>."
+  },
+  {
+   "p": "What happens if you close a unilateral cleft lip in a simple straight line?",
+   "r": "Cupid's bow peak is pulled up <b>from day one</b>; scar contraction then makes it worse."
+  },
+  {
+   "p": "Where does each technique gain lip height: Millard, Tennison-Randall, Fisher?",
+   "r": "Millard: <b>top</b>. Tennison-Randall: <b>bottom</b>. Fisher: <b>shared</b> (angled line + tiny triangle).",
+   "img_r": "esquema"
+  },
+  {
+   "p": "Name the technique that leaves each red scar (left, center, right)",
+   "r": "Left <b>Millard</b>, center <b>Tennison-Randall</b>, right <b>Fisher</b>.",
+   "img_p": "cicatrices",
+   "img_r": "esquema"
+  },
+  {
+   "p": "Where is the scar in a Fisher repair?",
+   "r": "On the <b>philtral crest</b>; none around the alar base or in the columella."
+  },
+  {
+   "p": "Classic weakness of the Millard repair",
+   "r": "A <b>vertically short lip</b>."
+  },
+  {
+   "p": "Classic weakness of the original Tennison repair",
+   "r": "A lip that is <b>too long</b>, and a zigzag scar crossing the philtral column."
+  },
+  {
+   "p": "Main costs of the Fisher repair according to Alonso",
+   "r": "More <b>lateral lip tissue discarded</b> and some short lips. It is easy to teach."
+  },
+  {
+   "p": "Which cleft lip techniques are measured before cutting, and which is adjusted while cutting?",
+   "r": "Measured: <b>Tennison-Randall and Fisher</b>. Adjusted while cutting: <b>Millard</b>."
+  },
+  {
+   "p": "Healthy side 10 mm, cleft side 8 mm. Size of the triangle in Tennison-Randall and in Fisher?",
+   "r": "Tennison-Randall <b>2 mm</b>; Fisher about <b>1 mm</b> (the Rose-Thompson effect adds ~1 mm)."
+  },
+  {
+   "p": "Usual triangle size: Tennison-Randall vs Fisher",
+   "r": "<b>3–5 mm</b> (mean 4) vs mean <b>1.24 mm</b> (0–2).",
+   "fuente": "Salyer & Bardach Vol II, pp. 434–436; Fisher 2005, PMID 15988248"
+  },
+  {
+   "p": "In the Millard repair, what do flaps A, B and C do?",
+   "r": "<b>A</b> rotates down and levels Cupid's bow. <b>B</b> advances into the gap under the columella. <b>C</b> lengthens the columella.",
+   "img_p": "millard"
+  },
+  {
+   "p": "Millard: you have rotated and still lack 2 mm. What maneuver?",
+   "r": "<b>Back-cut</b> at the end of the rotation incision (X).",
+   "img_r": "millard"
+  },
+  {
+   "p": "What structure must the Millard back-cut never cross, and why?",
+   "r": "The <b>healthy philtral column</b>: crossing it lengthens the normal side too and scars it. (It may pass the midline.)"
+  },
+  {
+   "p": "How does the Mohler modification differ from Millard?",
+   "r": "The rotation extends ~<b>2 mm into the columella</b>, filled with flap C, so the scar mirrors the healthy philtral column."
+  },
+  {
+   "p": "Define Noordhoff's point",
+   "r": "On the <b>lateral</b> lip, the most medial point where the <b>dry vermilion</b> is still full. It becomes the new Cupid's bow peak."
+  },
+  {
+   "p": "Noordhoff's point marked too medial: which deformity?",
+   "r": "<b>Whistle deformity</b> (not enough vermilion volume for the tubercle)."
+  },
+  {
+   "p": "Noordhoff's point marked too lateral: which deformity?",
+   "r": "A <b>transversely</b> short lip."
+  },
+  {
+   "p": "White-roll ending and lip fullness disagree when marking the lateral Cupid's bow peak. Which do you follow?",
+   "r": "<b>Fullness</b>: mark just before it attenuates, to avoid leaving residual cleft tissue.",
+   "fuente": "Losee 2003, PMID 12783007"
+  },
+  {
+   "p": "Vertically vs transversely short lip after repair: causes",
+   "r": "Vertical: insufficient rotation or scar contraction. Transverse: lateral peak marked <b>too lateral</b>."
+  },
+  {
+   "p": "Abnormal orbicularis insertions in a unilateral cleft lip",
+   "r": "Medial: <b>columellar base / anterior nasal spine</b>. Lateral: <b>alar base / pyriform rim</b>."
+  },
+  {
+   "p": "After repair the lip is symmetric at rest but bulges laterally when the child smiles. Cause?",
+   "r": "<b>Orbicularis not released and joined</b>, mainly its lateral insertion at the alar base."
+  },
+  {
+   "p": "After cleft lip repair: asymmetry at rest vs asymmetry on movement",
+   "r": "At rest → <b>skin and measurements</b>. On movement → <b>muscle</b>."
+  },
+  {
+   "p": "Where does the muscle repair start, according to Alonso?",
+   "r": "Alar base to the <b>anterior nasal spine</b>, then down to Cupid's bow."
+  },
+  {
+   "p": "Order of closure in cleft lip repair",
+   "r": "<b>Mucosa → muscle → skin</b>, with the nasal cartilage positioned before the muscle."
+  },
+  {
+   "p": "Two lines that must be aligned when closing the lip",
+   "r": "The <b>white roll</b> and the <b>wet-dry vermilion</b> line."
+  },
+  {
+   "p": "Which cartilage is repositioned in primary cleft nasal correction, and which is respected?",
+   "r": "Repositioned: <b>lower lateral (alar)</b>. Respected: <b>septum</b>.",
+   "img_r": "nariz"
+  },
+  {
+   "p": "Does primary nasal correction replace definitive rhinoplasty?",
+   "r": "No. The dome and alar base tend to <b>relapse</b>; definitive rhinoplasty comes after the maxilla."
+  },
+  {
+   "p": "Main features of the unilateral cleft nose",
+   "r": "Flattened dome, long deformed lateral crus, short columella on the cleft side, septum and columella deviated to the <b>healthy side</b>, displaced alar base."
+  },
+  {
+   "p": "Very wide cleft that cannot be closed without tension: which staged option?",
+   "r": "<b>Lip adhesion</b> first, definitive repair later. Cost: one more anesthetic and more scar.",
+   "fuente": "OMFS Secrets, Ch. 38, pp. 385–386"
+  },
+  {
+   "p": "Six weeks after repair the peak is 2 mm high with a red, hard scar. It was level at the end of surgery. What do you do?",
+   "r": "<b>Scar contraction</b>: massage, sun protection, support the family and reassess at about a year before any revision."
+  },
+  {
+   "p": "How do you tell insufficient rotation from scar contraction?",
+   "r": "Insufficient rotation: high <b>on the operating table</b>. Contraction: level at the end, rises over weeks."
+  },
+  {
+   "p": "Baby with cleft palate takes over an hour per feed and gains little weight. First step?",
+   "r": "<b>Special bottle</b> that does not need suction, semi-upright position, ~30-minute feeds and weekly weight. The cleft prevents suction.",
+   "fuente": "General knowledge"
+  },
+  {
+   "p": "Millard vs Tennison-Randall in randomized trials: result?",
+   "r": "<b>No overall difference</b> (n = 68 and n = 48).",
+   "fuente": "Abdullateef 2024, PMID 38259014; Adetayo 2018, PMID 29535963"
+  },
+  {
+   "p": "Mohler vs Fisher in one surgeon's series: lip revision and vermilion debulking?",
+   "r": "Revision <b>36 % vs 2.9 %</b>; debulking <b>6.1 % vs 37.1 %</b>. Not randomized, learning-curve bias.",
+   "fuente": "Mittermiller 2020, PMID 32766066"
+  },
+  {
+   "p": "Oral exam: 'Which cleft lip technique is best?'",
+   "r": "None is proven superior. Choose by the <b>vertical deficiency</b> and the technique you <b>master</b>, and justify it."
+  }
+ ]
+}

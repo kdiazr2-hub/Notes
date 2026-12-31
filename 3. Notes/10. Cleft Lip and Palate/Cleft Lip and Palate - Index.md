@@ -17,7 +17,7 @@ sesiones: 14
 - ↗ [[03. Development of the palate]] · *Embryology and Craniofacial Growth*
 
 ## 2. Cleft lip and nose
-- [ ] [[01. Unilateral cleft lip repair]]
+- [x] [[01. Unilateral cleft lip repair]]
 - [ ] [[02. Bilateral cleft lip repair]]
 - [ ] [[03. Secondary cleft lip and nasal deformities]]
 
