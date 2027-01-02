@@ -11,7 +11,7 @@ sesiones: 22
 > Tick a session when your notes for it are complete. Links marked ↗ point to sessions that live in another area.
 
 ## 1. Foundations
-- [ ] [[01. History of craniosynostosis surgery]]
+- [x] [[01. History of craniosynostosis surgery]]
 - [ ] [[02. Genetics of craniosynostosis]]
 - [ ] [[03. Clinical and antenatal diagnosis]]
 - [ ] [[04. Neuroimaging and evaluation tools]]

@@ -1,0 +1,185 @@
+{
+ "mazo": "Oral and Maxillofacial Surgery::11 Craniosynostosis::01 History of craniosynostosis surgery",
+ "fuente": "Craniosynostosis 01 · History (Di Rocco Ch. 1; Jimenez Ch. 1; Thaller)",
+ "etiquetas": [
+  "craniosynostosis",
+  "history",
+  "session01"
+ ],
+ "prefijo_media": "notes_cranio01_",
+ "imagenes": {
+  "sagittal": "2. Sources/Figuras/11. Craniosynostosis/Di Rocco Fig 39.1 - Sagittal synostosis with frontal and occipital bossing.jpg",
+  "bandeau": "2. Sources/Figuras/11. Craniosynostosis/Di Rocco Fig 44.6 - Frontal bone and orbital bandeau.jpg",
+  "harlequin": "2. Sources/Figuras/11. Craniosynostosis/Di Rocco Fig 9.4 - Harlequin eye on AP radiograph.jpg",
+  "springs": "2. Sources/Figuras/11. Craniosynostosis/Di Rocco Fig 41.4 - Spring placement after sagittal craniectomy.jpg",
+  "papilledema": "2. Sources/Figuras/11. Craniosynostosis/Di Rocco Fig 16.4 - Papilledema.jpg"
+ },
+ "tarjetas": [
+  {
+   "p": "Two reasons why a simple strip craniectomy for sagittal synostosis fails at 7 months",
+   "r": "<b>Reossification</b> and <b>compensatory deformity already fixed in bone</b>."
+  },
+  {
+   "p": "Why does bone re-form across a strip craniectomy?",
+   "r": "The <b>dura is osteogenic</b>, and slower brain growth no longer holds the edges apart."
+  },
+  {
+   "p": "Sagittal synostosis: which sutures produce the frontal bossing and the prominent occiput?",
+   "r": "<b>Coronal</b> → frontal bossing. <b>Lambdoid</b> → occiput.",
+   "img_r": "sagittal"
+  },
+  {
+   "p": "Which fused suture produces this head shape?",
+   "r": "<b>Sagittal</b> (scaphocephaly): long anteroposterior axis, frontal and occipital bossing.",
+   "img_p": "sagittal"
+  },
+  {
+   "p": "Dominant axis of overgrowth: sagittal vs bicoronal or multisuture synostosis",
+   "r": "Sagittal: <b>anteroposterior</b>. Bicoronal or multisuture: suspect <b>height</b> (turricephaly)."
+  },
+  {
+   "p": "Why does resecting the fused suture not erase the bossing?",
+   "r": "The suture is the <b>cause</b>; the bossing is a <b>consequence</b> already formed in bone."
+  },
+  {
+   "p": "In endoscopic repair, what pushes and what guides?",
+   "r": "The <b>brain</b> pushes. The <b>helmet</b> guides."
+  },
+  {
+   "p": "Is the helmet optional after endoscopic strip craniectomy?",
+   "r": "<b>No.</b> It is part of the treatment."
+  },
+  {
+   "p": "Best age for endoscopic repair according to Jimenez",
+   "r": "By <b>3 months</b>; typically no later than <b>6 months</b>.",
+   "fuente": "Jimenez 2023, p. 59"
+  },
+  {
+   "p": "Isolated sagittal synostosis at 10 weeks: operation of choice and why",
+   "r": "<b>Endoscopic + helmet</b>: rapid brain growth can still reshape the skull."
+  },
+  {
+   "p": "Isolated sagittal synostosis at 11 months: operation and why",
+   "r": "<b>Vault remodeling</b>: little growth left, thicker bone, so shape is corrected on the table."
+  },
+  {
+   "p": "Why does a linear coronal craniectomy not correct coronal synostosis?",
+   "r": "It does not affect the synostosis at the <b>skull base</b>.",
+   "fuente": "Hoffman and Mohr 1976"
+  },
+  {
+   "p": "What is the orbital bandeau?",
+   "r": "The <b>supraorbital rim</b> with the anterior orbital roof and its lateral extension.",
+   "img_r": "bandeau"
+  },
+  {
+   "p": "Name the two pieces and the operation",
+   "r": "<b>Frontal bone</b> (upper) and <b>orbital bandeau</b> (lower; also in b): fronto-orbital advancement.",
+   "img_p": "bandeau"
+  },
+  {
+   "p": "Does fronto-orbital advancement move the whole cranial base?",
+   "r": "<b>No.</b> Only its anterior, orbital part."
+  },
+  {
+   "p": "Name this radiographic sign and the suture involved",
+   "r": "<b>Harlequin eye</b>: unilateral <b>coronal</b> synostosis.",
+   "img_p": "harlequin"
+  },
+  {
+   "p": "What causes the harlequin eye?",
+   "r": "Superolateral elevation of the <b>sphenoid wing</b> and superior orbital margin.",
+   "img_r": "harlequin"
+  },
+  {
+   "p": "Contribution of Tessier (with Guiot)",
+   "r": "Combined <b>intra- and extracranial</b> approach: the start of modern craniofacial surgery."
+  },
+  {
+   "p": "Hoffman and Mohr 1976: contribution",
+   "r": "<b>Lateral canthal advancement</b> of the supraorbital margin in coronal synostosis.",
+   "fuente": "Hoffman and Mohr 1976"
+  },
+  {
+   "p": "Marchac 1978: contribution",
+   "r": "Reshaped <b>supraorbital bar</b> plus a <b>one-piece</b> new forehead.",
+   "fuente": "Marchac 1978"
+  },
+  {
+   "p": "Who introduced endoscopic craniectomy with helmet therapy, and when?",
+   "r": "<b>Jimenez and Barone, 1998</b> (4 infants aged 2–12 weeks).",
+   "fuente": "Jimenez and Barone 1998"
+  },
+  {
+   "p": "Who introduced cranial springs, and what is their main drawback?",
+   "r": "<b>Lauritzen</b> (from 1997). They need a <b>second operation</b> for removal.",
+   "img_r": "springs"
+  },
+  {
+   "p": "First surgeons credited with craniectomy for craniosynostosis",
+   "r": "<b>Lannelongue</b> (1890) and <b>Lane</b> (operated 1888, published 1892)."
+  },
+  {
+   "p": "Why was craniosynostosis surgery nearly abandoned around 1894?",
+   "r": "<b>Jacobi</b> (<i>Non nocere</i>) denounced about 50 % mortality, largely in <b>microcephalic</b> children: a wrong indication."
+  },
+  {
+   "p": "Why was Zenker's solution on the dura abandoned?",
+   "r": "<b>Seizures</b>: 6 of 34 patients.",
+   "fuente": "Pawl and Sugar 1972, cited in Marlin 1980"
+  },
+  {
+   "p": "Microcephaly vs craniosynostosis: who limits whom?",
+   "r": "Microcephaly: the <b>brain</b> does not push. Craniosynostosis: the <b>suture</b> does not yield."
+  },
+  {
+   "p": "Small symmetric skull, no ridge, open sutures, global delay. Operate?",
+   "r": "<b>No.</b> It is microcephaly."
+  },
+  {
+   "p": "Which craniosynostosis can mimic microcephaly?",
+   "r": "<b>Multisuture</b> synostosis. Check imaging and the fundus."
+  },
+  {
+   "p": "Any craniosynostosis case: what do you assess BEFORE shape?",
+   "r": "<b>Functional risk</b>: intracranial pressure, vision, airway."
+  },
+  {
+   "p": "Name this finding and its meaning in a child with craniosynostosis",
+   "r": "<b>Papilledema</b>: raised intracranial pressure. Treatment becomes urgent.",
+   "img_p": "papilledema"
+  },
+  {
+   "p": "Untreated papilledema in craniosynostosis: what is lost irreversibly?",
+   "r": "<b>Vision</b>, through optic atrophy."
+  },
+  {
+   "p": "Does a normal fundus exclude raised intracranial pressure?",
+   "r": "<b>No.</b> Papilledema is highly specific but not necessarily sensitive."
+  },
+  {
+   "p": "11-month-old, recurrence after strip craniectomy, with papilledema. Operation?",
+   "r": "Urgent <b>vault remodeling with expansion</b>: adds volume and corrects shape."
+  },
+  {
+   "p": "Transfusion rate: endoscopic vs open repair",
+   "r": "<b>26 % vs 81 %</b> (31 centers, propensity-matched).",
+   "fuente": "Thompson 2018"
+  },
+  {
+   "p": "Final cephalic index in sagittal synostosis: endoscopic vs vault remodeling vs springs",
+   "r": "<b>No significant difference</b> (15 studies, n = 1436).",
+   "fuente": "Duan 2025"
+  },
+  {
+   "p": "Does neurodevelopment settle the choice between endoscopic and open repair?",
+   "r": "<b>No.</b> Hashim favors whole vault; Magge finds no difference.",
+   "fuente": "Hashim 2014; Magge 2024"
+  },
+  {
+   "p": "What did Delashaw, Persing and Jane add to Virchow's law?",
+   "r": "Where compensation appears: fused bones act as <b>one plate</b>, and <b>adjacent</b> sutures compensate most.",
+   "fuente": "Delashaw 1989"
+  }
+ ]
+}
